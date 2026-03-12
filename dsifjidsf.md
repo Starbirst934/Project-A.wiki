@@ -7,3 +7,5 @@ Some of my projects so far:
 [fizzbuzz.py](https://github.com/user-attachments/files/25949308/fizzbuzz.py)
 
 [factorial.py](https://github.com/user-attachments/files/25949311/factorial.py)
+
+More will be added soon!
