@@ -1,1 +1,1 @@
-Welcome to the Project-A wiki!
+Welcome to the Project-A wiki! Nothing big right now. Check back soon!
