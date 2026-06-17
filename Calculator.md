@@ -1,8 +1,8 @@
 **CALCULATOR**
 
-I am working on a new calculator project! So far there are 6 operations you can use: Addition, subtraction, multiplication, division, modulus, and a special operation which adds two chosen numbers and multiplies the answer by the second chosen number.
+I am working on a new calculator project! So far there are 8 operations you can use: Addition, subtraction, multiplication, division, modulus,  a special operation, which adds two chosen numbers and multiplies the answer by the second chosen number, an exponentiation operation, and a squaring function.
 
-The program will ask you if you want to exit after every calculation which I'm trying to change. You can type "y" or "yes" to keep calculating anything else will stop the program. Anything else will **not** work and the program will stop!
+The program will ask you if you want to exit after your first calculation. You can type "y" or "yes" to keep calculating anything else will stop the program.
 
 When you type in your two numbers you want to calculate the program will tell you the answer. For example, "1.0 + 1.0 = 2.0". I am working on a way to use your previous result in a calculation for a new one and a function to add up to 3 numbers to calculate. 
 
