@@ -4,7 +4,7 @@ I am working on a new calculator project! So far there are 9 operations you can 
 
 The program will ask you if you want to exit after your first calculation. You can type "y" or "yes" to keep calculating anything else will stop the program.
 
-When you type in your two numbers you want to calculate the program will tell you the answer. For example, "1.0 + 1.0 = 2.0". I am working on a function to add up to 3 numbers to calculate. 
+When you type in your two numbers you want to calculate the program will tell you the answer. For example, "1.0 + 1.0 = 2.0". I am working on a way to add up to 3 numbers to calculate. 
 
 **(UPDATE 1):**
 
